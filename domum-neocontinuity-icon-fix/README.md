@@ -1,4 +1,4 @@
-<p align="center"><img src="images/logo.png" width="128" alt="logo"></p>
+![Domum x NeoContinuity Icon Fix](images/banner-1680.png)
 
 # Domum x NeoContinuity Icon Fix
 
