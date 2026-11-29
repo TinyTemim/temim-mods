@@ -4,6 +4,8 @@
 
 Fixes invisible **Domum Ornamentum** item icons (doors, trapdoors and more) when **NeoContinuity** is installed.
 
+**Download:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/domum-x-neocontinuity-icon-fix)
+
 ![Before and after](images/before-after.png)
 
 ## The problem
