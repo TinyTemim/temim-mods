@@ -17,6 +17,9 @@ Fixes invisible **Domum Ornamentum** item icons (doors, trapdoors and more) with
 
 Domum Ornamentum has no Fabric version, so there is no Fabric build.
 
+## How to install
+Put the jar in your `mods` folder and start the game. Or just click Install for your modpack in the CurseForge app.
+
 ## The problem
 Continuity wraps item models in its emissive-texture wrapper (`EmissiveBakedModel`) whenever a resource pack with emissive textures is active. While emissive textures are enabled, that wrapper reports `isVanillaAdapter() == false`, so the active Fabric renderer (Sodium or Indigo) draws the item through `emitItemQuads()`. That path never calls `getRenderPasses(ItemStack, boolean)`, and Domum Ornamentum builds its item geometry only there. Doors and trapdoors end up with no geometry at all.
 
