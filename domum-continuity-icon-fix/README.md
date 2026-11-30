@@ -14,8 +14,6 @@ Fixes invisible **Domum Ornamentum** item icons (doors, trapdoors and more) with
 | NeoContinuity | NeoForge 1.21.1 | Yes, fixed |
 | Continuity (original, through Sinytra Connector + Forgified Fabric API) | NeoForge 1.21.1 | Yes, fixed |
 | Continuity (original, through Sinytra Connector + Forgified Fabric API) | Forge 1.20.1 | Yes, fixed (Forge build) |
-| Continuity: NeoForged | NeoForge 1.21.1 | No, the bug doesn't happen there |
-| Fusion, Athena | NeoForge 1.21.1 | No, they don't cause this bug |
 
 Domum Ornamentum has no Fabric version, so there is no Fabric build.
 
