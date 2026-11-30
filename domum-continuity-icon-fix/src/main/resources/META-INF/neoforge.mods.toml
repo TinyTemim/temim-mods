@@ -1,0 +1,28 @@
+modLoader = "lowcodefml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+    modId = "domumcontinuityfix"
+    version = "1.0.1"
+    displayName = "Domum x Continuity Icon Fix"
+    displayURL = "https://www.curseforge.com/minecraft/mc-mods/domum-x-continuity-icon-fix"
+    authors = "Temim"
+    description = """Fixes invisible Domum Ornamentum item icons (doors, trapdoors, ...) when Continuity is installed: NeoContinuity, or the original Continuity through Sinytra Connector. Only affects Domum Ornamentum models; everything else is untouched."""
+
+[[mixins]]
+    config = "domumcontinuityfix.mixins.json"
+
+[[dependencies.domumcontinuityfix]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1.0,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.domumcontinuityfix]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.1,1.22)"
+    ordering = "NONE"
+    side = "BOTH"
